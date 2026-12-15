@@ -14,6 +14,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://vitorblan.github.io/contrib-man/" target="_blank">
+    <img src="https://img.shields.io/badge/🎮_Jogar-Contrib--Man-d10f0f?style=for-the-badge" alt="Jogar Contrib-Man" />
+  </a>
+</p>
+
 <hr>
 
 <h3 align="center">🔭 Mastered technologies</h3>
