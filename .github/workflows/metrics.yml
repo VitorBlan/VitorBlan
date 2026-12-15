@@ -18,6 +18,7 @@ jobs:
           base: header, activity, community, repositories, metadata
           config_timezone: America/Cuiaba
           config_display: large
+          config_order: base.header, base.activity+community, base.repositories, isocalendar, languages
           extras_css: |
             svg { background: #0d1117; border-radius: 8px; }
             svg, .field { color: #c9d1d9; }
@@ -30,9 +31,5 @@ jobs:
           plugin_languages_details: ""
 
           plugin_lines: yes
-
-          plugin_projects: yes
-          plugin_projects_limit: 1
-          plugin_projects_descriptions: yes
 
          
