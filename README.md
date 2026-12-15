@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pagespeed/pagespeed.svg" alt="PageSpeed Insights" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pacman/pacman-contribution-graph-dark.svg" alt="Pac-Man comendo minhas contribuições" width="100%" />
 </p>
 
