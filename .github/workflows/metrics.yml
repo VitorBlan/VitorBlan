@@ -18,7 +18,7 @@ jobs:
           base: header, activity, community, repositories, metadata
           config_timezone: America/Cuiaba
           config_display: large
-          config_order: base.header, base.activity+community, base.repositories, isocalendar, languages
+          config_order: base.header, base.activity+community, base.repositories, pagespeed, isocalendar, languages
           extras_css: |
             svg { background: #0d1117; border-radius: 8px; }
             svg, .field { color: #c9d1d9; }
@@ -32,4 +32,5 @@ jobs:
 
           plugin_lines: yes
 
-         
+          plugin_pagespeed: yes
+          plugin_pagespeed_url: https://vitorblan.github.io/portfolio-vitu/
