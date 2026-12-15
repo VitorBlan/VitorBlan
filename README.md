@@ -9,7 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pacman/pacman-contribution-graph-dark.svg" alt="Pac-Man comendo minhas contribuições" width="100%" />
+  <a href="https://github.com/VitorBlan?tab=overview" target="_blank">
+    <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pacman/pacman-contribution-graph-dark.svg" alt="Pac-Man comendo minhas contribuições" width="100%" />
+  </a>
 </p>
 
 <hr>
