@@ -18,6 +18,9 @@ jobs:
           base: header, activity, community, repositories, metadata
           config_timezone: America/Cuiaba
           config_display: large
+          extras_css: |
+            svg { background: #0d1117; border-radius: 8px; }
+            svg, .field { color: #c9d1d9; }
 
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
@@ -27,7 +30,10 @@ jobs:
           plugin_languages_details: ""
 
           plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
           plugin_habits_charts: yes
+          plugin_habits_charts_type: classic
           plugin_habits_facts: no
 
           plugin_lines: yes
