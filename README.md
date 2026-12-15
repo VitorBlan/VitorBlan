@@ -9,14 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pacman/pacman-contribution-graph-dark.svg" target="_blank">
-    <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pacman/pacman-contribution-graph-dark.svg" alt="Pac-Man comendo minhas contribuições" width="100%" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://vitorblan.github.io/contrib-man/" target="_blank">
-    <img src="https://img.shields.io/badge/🎮_Jogar-Contrib--Man-d10f0f?style=for-the-badge" alt="Jogar Contrib-Man" />
+    <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pacman/pacman-contribution-graph-dark.svg" alt="Clique para jogar o Contrib-Man" width="100%" />
   </a>
 </p>
 
