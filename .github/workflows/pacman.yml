@@ -21,7 +21,7 @@ jobs:
         uses: AndreRuperto/svg-pacman-contributions@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+          github_token: ${{ secrets.METRICS_TOKEN }}
           theme: github-dark
           output_directory: dist
           player_style: oportunista
