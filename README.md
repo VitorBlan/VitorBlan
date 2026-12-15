@@ -3,7 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pagespeed/pagespeed.svg" alt="PageSpeed Insights" width="100%" />
+  <a href="https://vitorblan.github.io/portfolio-vitu/" target="_blank">
+    <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pagespeed/pagespeed.svg" alt="PageSpeed Insights do meu portfólio" width="100%" />
+  </a>
 </p>
 
 <p align="center">
