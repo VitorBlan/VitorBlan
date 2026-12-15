@@ -7,9 +7,8 @@
     <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pagespeed/pagespeed.svg" alt="PageSpeed Insights do meu portfólio" width="100%" />
   </a>
 </p>
-
 <p align="center">
-  <a href="https://github.com/VitorBlan?tab=overview" target="_blank">
+  <a href="https://vitorblan.github.io/portfolio-vitu/#github" target="_blank">
     <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pacman/pacman-contribution-graph-dark.svg" alt="Pac-Man comendo minhas contribuições" width="100%" />
   </a>
 </p>
