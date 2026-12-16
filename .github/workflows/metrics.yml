@@ -22,6 +22,11 @@ jobs:
           extras_css: |
             svg { background: #0d1117; border-radius: 8px; }
             svg, .field { color: #c9d1d9; }
+            [fill="#ebedf0"] { fill: #21262d !important; }
+            [fill="#9be9a8"] { fill: #f7b5b5 !important; }
+            [fill="#40c463"] { fill: #ec6b6b !important; }
+            [fill="#30a14e"] { fill: #d10f0f !important; }
+            [fill="#216e39"] { fill: #8a0000 !important; }
 
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year

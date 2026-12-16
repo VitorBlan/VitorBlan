@@ -26,6 +26,10 @@ jobs:
           output_directory: dist
           player_style: oportunista
 
+      - name: Trocar verde por vermelho
+        run: |
+          sed -i -e "s/#0e4429/#4a0f12/Ig" -e "s/#006d32/#8a1216/Ig" -e "s/#26a641/#d10f0f/Ig" -e "s/#39d353/#ff4d4d/Ig" dist/*.svg
+
       - name: Publicar na branch pacman
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
