@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="/github-metrics.svg" alt="GitHub Metrics" width="100%" />
-</p>
-
-<p align="center">
   <a href="https://vitorblan.github.io/portfolio-vitu/" target="_blank">
     <img src="https://raw.githubusercontent.com/VitorBlan/VitorBlan/pagespeed/pagespeed.svg" alt="PageSpeed Insights do meu portfólio" width="100%" />
   </a>
+</p>
+
+<p align="center">
+  <img src="/github-metrics.svg" alt="GitHub Metrics" width="100%" />
 </p>
 
 <p align="center">
